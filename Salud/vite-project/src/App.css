@@ -1,0 +1,9 @@
+/* Estilos generales de la aplicación */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #ffffffc4;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+  

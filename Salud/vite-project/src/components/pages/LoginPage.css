@@ -1,0 +1,32 @@
+/* Contenedor principal */
+.login-page {
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* Lado izquierdo - Imagen */
+  .login-image {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  
+  .login-image img {
+    width: 69%;
+    max-width: 90%;
+    height: auto;
+    border-radius: 10px;
+  }
+  
+  /* Lado derecho - Contenido de login */
+  .login-content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  

@@ -1,0 +1,69 @@
+/* src/components/AlertBox.css */
+
+.alert-box {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    color: #333;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    max-width: 400px;
+    z-index: 9999;
+    opacity: 0;
+    animation: fadeIn 0.5s forwards; /* Animación de desvanecimiento */
+  }
+  
+  .alert-box.success {
+    border-left: 8px solid #28a745;
+  }
+  
+  .alert-box.error {
+    border-left: 8px solid #dc3545;
+  }
+  
+  .alert-content {
+    display: flex;
+    align-items: center;
+  }
+  
+  .alert-icon {
+    font-size: 24px;
+    margin-right: 15px;
+  }
+  
+  .alert-message {
+    font-size: 16px;
+    flex-grow: 1;
+  }
+  
+  .close-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: #888;
+    cursor: pointer;
+    padding: 5px;
+    transition: color 0.2s ease-in-out;
+  }
+  
+  .close-btn:hover {
+    color: #333;
+  }
+  
+  /* Animación de desvanecimiento */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  

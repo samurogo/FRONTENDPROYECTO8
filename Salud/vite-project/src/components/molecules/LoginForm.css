@@ -1,0 +1,109 @@
+/* Contenedor del formulario */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgb(255, 255, 255);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    width: 400px;
+  }
+  
+  /* Título del formulario */
+  .login-form h2 {
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 1.8em;
+  }
+  
+  /* Contenedor de inputs */
+  .input-container {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  /* Input modernizado */
+  .input-field {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    background: transparent;
+    outline: none;
+    font-size: 1em;
+    transition: border-color 0.3s ease;
+  }
+  
+  /* Efecto al pasar el cursor */
+  .input-field:focus {
+    border-bottom: 2px solid #007bff;
+  }
+  
+  /* Mensaje de error */
+  .error {
+    color: red;
+    font-size: 0.9em;
+    margin-top: 5px;
+  }
+  
+  /* Botón de inicio de sesión */
+  .btn-submit {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    font-size: 1em;
+  }
+  
+  /* Botón deshabilitado */
+  .btn-submit:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+  }
+  
+  /* Efecto hover del botón */
+  .btn-submit:hover:not(:disabled) {
+    background-color: #0056b3;
+    transform: scale(1.05);
+  }
+  
+  .error-message {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 10px;
+    font-weight: bold;
+  }
+  
+  .password-container {
+    position: relative;
+    width: 100%;
+    margin-left: -20px;
+  }
+  
+  /* Estilo para el campo de contraseña */
+.password-container input {
+  width: 100%;
+  padding-right: 5px; /* Espacio para el ícono */
+} 
+
+/* Estilo para el ícono */
+.password-container i {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 1.2em;
+  color: #000000;
+}
+
+
+  .password-container i:hover {
+    color: #000000; /* Color más oscuro al hacer hover */
+  }
+  

@@ -1,0 +1,182 @@
+/* Contenedor del formulario de registro */
+.registro-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  width: 400px;
+}
+
+/* Título del formulario */
+.registro-form h2 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 1.8em;
+}
+
+/* Estilos generales de los campos de entrada */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-size: 1em;
+  transition: border-color 0.3s;
+}
+
+/* Cambiar color del borde al enfocar */
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+  border-color: #007bff;
+}
+
+/* Botón de registro */
+.btn-submit {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  font-size: 1em;
+}
+
+.btn-submit:hover:not(:disabled) {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+/* Mensajes de error */
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.password-message {
+  font-size: 14px;
+  margin-top: -10px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.password-requirements {
+  font-size: 14px;
+  color: red;
+  margin-top: 5px;
+}
+
+.password-mismatch {
+  font-size: 14px;
+  color: red;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* Barra de retroalimentación de la contraseña */
+.password-strength {
+  width: 60%; /* Barra más corta */
+  height: 4px;
+  border-radius: 5px;
+  margin-top: 10px;
+  background-color: #ddd;
+  position: relative;
+  transition: background-color 0.3s, width 0.3s;
+  display: none; /* Ocultar por defecto */
+}
+
+.password-strength span {
+  display: block;
+  height: 100%;
+  border-radius: 5px;
+}
+
+/* Estilos para cada tipo de seguridad de contraseña */
+.password-weak {
+  width: 33%;
+  background-color: red;
+}
+
+.password-medium {
+  width: 66%;
+  background-color: orange;
+}
+
+.password-strong {
+  width: 100%;
+  background-color: green;
+}
+
+/* Validación para el campo "Nombre" */
+input[type="text"] {
+  pattern: "^[A-Za-zÁÉÍÓÚáéíóúÑñ\s]+$"; /* Solo letras y espacios */
+}
+
+/* Estilos de la barra de retroalimentación de la contraseña */
+.password-strength {
+  width: 60%;
+  height: 4px;
+  border-radius: 5px;
+  margin-top: 10px;
+  background-color: #ddd;
+  position: relative;
+  transition: background-color 0.3s, width 0.3s;
+  display: none; /* Ocultar la barra de seguridad por defecto */
+}
+
+.password-strength span {
+  display: block;
+  height: 100%;
+  border-radius: 5px;
+}
+
+/* Estilos para cada nivel de seguridad de la contraseña */
+.password-weak {
+  width: 33%;
+  background-color: red;
+}
+
+.password-medium {
+  width: 66%;
+  background-color: orange;
+}
+
+.password-strong {
+  width: 100%;
+  background-color: green;
+}
+
+/* Estilos para el campo "Confirmar Contraseña" */
+input[type="password"]:nth-of-type(2) {
+  margin-bottom: 10px;
+}
+
+/* Mensaje de contraseñas no coinciden */
+.password-mismatch {
+  font-size: 14px;
+  color: red;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+
+*/link*/
+.link {
+  color: #007bff;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.link:hover {
+  color: #0056b3;
+}

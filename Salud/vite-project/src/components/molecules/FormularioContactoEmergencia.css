@@ -1,0 +1,70 @@
+.registro-form {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 30px;
+  }
+  
+  .registro-form h2 {
+    text-align: center;
+  }
+  
+  .input-container {
+    margin-bottom: 20px;
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+  }
+  
+ .lada-container label {
+  width: 48%;
+  gap: 15px;
+ }
+
+  .input-container label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+  }
+  
+  .input-container input,
+  .input-container select {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .input-container input[type="file"] {
+    padding: 0;
+  }
+  
+  button {
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #45a049;
+  }
+
+  .gif-icon {
+    width: 100px; /* Tamaño del GIF, puedes ajustarlo según tus necesidades */
+    height: auto; /* Mantiene la proporción del GIF */
+    transition: width 0.3s ease; /* Para animar el cambio de tamaño si lo deseas */
+    margin-left: 145px;
+  }
+  
+  

@@ -1,0 +1,111 @@
+/* Contenedor principal del formulario */
+.registro-foorm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgb(255, 255, 255);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 650px;
+  margin: auto;
+  margin-top: 30px;
+}
+
+/* Título del formulario */
+.registro-form h2 {
+  color: #333;
+  font-size: 2em;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Input general */
+.input-field {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  background: transparent;
+  outline: none;
+  font-size: 1.2em;
+  transition: border-color 0.3s ease;
+}
+
+/* Efecto al hacer foco */
+.input-field:focus {
+  border-bottom: 2px solid #007bff;
+}
+
+/* Input de tipo "textarea" para dirección */
+.textarea-field {
+  width: 100%;
+  padding: 10px;
+  height: 80px;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  background: transparent;
+  outline: none;
+  font-size: 1.2em;
+  transition: border-color 0.3s ease;
+}
+
+.textarea-field:focus {
+  border-bottom: 2px solid #007bff;
+}
+
+/* Botón de registro */
+.btn-submit {
+  width: 50%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  font-size: 1.2em;
+}
+
+/* Efecto hover del botón */
+.btn-submit:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+/* Input de imagen */
+.input-image {
+  margin-top: 10px;
+  width: 100%;
+}
+
+/* Contenedor para los inputs con texto y número */
+.input-container {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+/* Estilo para inputs de celular y país */
+.input-container .input-field {
+  width: 48%;
+  font-size: 1.1em;
+}
+
+/* Mensajes de error */
+.error-message {
+  color: red;
+  font-size: 0.9em;
+  margin-top: 5px;
+}
+
+.gif-iconn {
+  width: 100px; /* Tamaño del GIF, puedes ajustarlo según tus necesidades */
+  height: auto; /* Mantiene la proporción del GIF */
+  transition: width 0.3s ease; /* Para animar el cambio de tamaño si lo deseas */
+  margin-left: 15px;
+}

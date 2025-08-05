@@ -1,0 +1,67 @@
+.contacto-emergencia-container {
+    margin-top: 150px;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    width: 65%;
+    margin-left: 250px;
+    
+  }
+  
+  .info-containers {
+    display: flex;
+    gap: 20px; /* Espacio entre los contenedores */
+  }
+  
+  .patient-info-container, .emergency-contact-container {
+    flex: 1; /* Esto hace que los contenedores tomen un 50% de espacio cada uno */
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .patient-info-container h2, .emergency-contact-container h2 {
+    margin-top: 0;
+    font-size: 1.5rem;
+  }
+  
+  .patient-info-container p, .emergency-contact-container p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #333;
+  }
+  
+  .patient-info-container strong, .emergency-contact-container strong {
+    font-weight: bold;
+  }
+  
+  .agregar-btn-container {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .agregar-btn {
+    background-color: #3498db;
+    color: #fff;
+    font-size: 1rem;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 200px;
+  }
+  
+  .agregar-btn:hover {
+    background-color: #2980b9;
+  }
+  
+  
+.info-gif {
+    width: 100px; /* Ajusta el tamaño del GIF */
+    height: auto;
+    margin-bottom: 10px; /* Espacio entre el GIF y el título */
+    margin-left: 10px;
+  }

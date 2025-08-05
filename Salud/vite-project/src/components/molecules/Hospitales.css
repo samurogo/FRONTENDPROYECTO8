@@ -1,0 +1,100 @@
+/* Estilo general para la sección de hospitales */
+.hospitales-container {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  /* Estilo del título */
+  .hospitales-container h1 {
+    font-size: 36px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+  }
+  
+  /* Estilo de la tabla */
+  .hospitales-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  /* Estilo de las celdas */
+  .hospitales-table th, .hospitales-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+  }
+  
+  /* Estilo de las filas */
+  .hospitales-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  
+  /* Estilo de las imágenes */
+  .hospital-image {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+  }
+  
+  /* Estilo de la calificación de atención */
+  .hospitales-table td:last-child {
+    font-size: 18px;
+    color: #f39c12; /* Color dorado para las estrellas */
+  }
+  
+  .hospitales-table th {
+    background-color: #34495e;
+    color: white;
+    font-size: 18px;
+  }
+  
+  .hospitales-table td {
+    font-size: 16px;
+    color: #2c3e50;
+  }
+  
+  .hospitales-table tr:hover {
+    background-color: #ecf0f1; /* Color de fondo cuando se pasa el cursor */
+  }
+  
+  /* Contenedor para el GIF */
+.gif-container {
+    text-align: center; /* Centra el GIF */
+    margin-bottom: 20px; /* Espaciado debajo del GIF */
+  }
+  
+  /* Estilos para el GIF */
+  .hospitales-gif {
+    width: 150px; /* Ajusta el tamaño del GIF */
+    height: auto;
+  }
+  .hospitales-table td.star-rating {
+    color: orange; /* Establece el color de las estrellas */
+  }
+
+  .hospitales-table td.address {
+    color: black; /* O el color que prefieras para las direcciones */
+  }
+
+
+  .hospitales-table th, .hospitales-table td {
+    padding: 10px;
+    text-align: center;
+  }
+  
+  .phone {
+    font-weight: bold;
+    color: #ff0000 !important; /* Azul fuerte */
+    text-decoration: none;
+  }
+  
+  .phone a {
+    color: #007bff !important; /* Asegura que los enlaces no tomen otro color */
+    text-decoration: none;
+  }
+  
+  .phone a:hover {
+    color: #0056b3; /* Azul más oscuro al pasar el mouse */
+  }
+  
